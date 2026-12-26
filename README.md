@@ -2,7 +2,7 @@ GL&HF
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/JungSeong/JungSeong.github.io/master/img/stacks/tech-stack.svg"
+    src="./tech-stack.svg"
     alt="Tech Stacks"
   />
 </p>
