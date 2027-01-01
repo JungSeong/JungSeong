@@ -82,7 +82,7 @@
                 AI
               </text>
             </g>
-      <g transform="translate(303, 132)">
+      <g transform="translate(234, 132)">
         
       <g transform="translate(0, 15)">
         
@@ -96,10 +96,10 @@
     
       <g transform="translate(90, 15)">
         
-      <svg xmlns="http://www.w3.org/2000/svg" width="54" height="28" role="img" aria-label="RL">
-        <rect width="54" height="28" rx="3" fill="#161B22" />
-        <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUkwiPgogIDxwYXRoIGZpbGw9IiNhYzc5ZWQiIGQ9Ik00IDE3aDd2LTVIOFY5aDNWNmgzdjNoLTJ2M2gydjhINHoiLz4KICA8cGF0aCBmaWxsPSIjOTI2NmQ4IiBkPSJNMCAxNGg4djhIMHoiLz4KICA8cGF0aCBmaWxsPSIjZjNlYWZmIiBkPSJNMiAxNmg0djRIMnoiLz4KICA8cGF0aCBmaWxsPSIjZmZhNDJhIiBkPSJNMTcgMGgzdjRoNHYzaC0ydjJoMXYzaC0zdi0yaC0zdjJoLTNWOWgxVjdoLTJWNGg0eiIvPgogIDxwYXRoIGZpbGw9IiNmZmVhNmQiIGQ9Ik0xNyAyaDJ2M2g0djFoLTJ2MmgtMVY3aC0zdjJoLTFWNmgtMlY1aDN6Ii8+Cjwvc3ZnPgo=" x="7" y="6" width="16" height="16" preserveAspectRatio="xMidYMid meet" />
-        <text x="29" y="18" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="11">RL</text>
+      <svg xmlns="http://www.w3.org/2000/svg" width="192" height="28" role="img" aria-label="Reinforcement Learning">
+        <rect width="192" height="28" rx="3" fill="#161B22" />
+        <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUmVpbmZvcmNlbWVudCBMZWFybmluZyI+CiAgPHBhdGggZmlsbD0iI2FiN2FmZiIgZD0iTTEgMTFWNmgyVjRoMlYyaDRWMGgydjJoMnYyaC0ydjJIOVY1SDZ2Mkg0djR6Ii8+CiAgPHBhdGggZmlsbD0iIzI2YzJhOSIgZD0iTTIzIDEzdjVoLTJ2MmgtMnYyaC00djJoLTJ2LTJoLTJ2LTJoMnYtMmgydjFoM3YtMmgydi00eiIvPgogIDxwYXRoIGZpbGw9IiNmNTk2MjIiIGQ9Ik0xOCAwaDN2M2gzdjNoLTJ2MmgxdjNoLTN2LTFoLTJ2MWgtM1Y4aDFWNmgtMlYzaDR6Ii8+CiAgPHBhdGggZmlsbD0iI2ZmZTA1NiIgZD0iTTE4IDFoMnYzaDN2MWgtMXYxaC0xdjNoLTFWOGgtMnYxaC0xVjZoLTFWNWgtMVY0aDN6Ii8+CiAgPHBhdGggZmlsbD0iIzY2OTllZCIgZD0iTTEgMTNoNXYtMmgydjJoNXYyaDF2NWgtMnYySDJ2LTJIMHYtNWgxeiIvPgogIDxwYXRoIGZpbGw9IiNjOGU1ZmYiIGQ9Ik0yIDEzaDEwdjhIMnpNNSA5aDR2M0g1eiIvPgogIDxwYXRoIGZpbGw9IiMyNzIwNGYiIGQ9Ik0yIDE1aDEwdjVIMnoiLz4KICA8cGF0aCBmaWxsPSIjNjhmOWYyIiBkPSJNNCAxNmgydjNINHptNCAwaDJ2M0g4eiIvPgo8L3N2Zz4K" x="7" y="6" width="16" height="16" preserveAspectRatio="xMidYMid meet" />
+        <text x="29" y="18" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="11">Reinforcement Learning</text>
       </svg>
     
       </g>
