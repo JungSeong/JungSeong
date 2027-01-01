@@ -1,20 +1,20 @@
 
       <svg
         width="750"
-        height="235"
-        viewBox="0 0 750 235"
+        height="299"
+        viewBox="0 0 750 299"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
-        aria-label="Tech Stack: Hardware: Software"
+        aria-label="Tech Stack: Hardware: AI: Software"
       >
-        <title>Tech Stack: Hardware: Software</title>
+        <title>Tech Stack: Hardware: AI: Software</title>
 
         <rect
           x="0.5"
           y="0.5"
           rx="4.5"
-          height="234"
+          height="298"
           stroke="#21262D"
           width="749"
           fill="#0D1117"
@@ -79,10 +79,39 @@
     
       <g transform="translate(25, 132)">
               <text x="0%" y="0" text-anchor="start" class="subtitle">
+                AI
+              </text>
+            </g>
+      <g transform="translate(303, 132)">
+        
+      <g transform="translate(0, 15)">
+        
+      <svg xmlns="http://www.w3.org/2000/svg" width="80" height="28" role="img" aria-label="Vision">
+        <rect width="80" height="28" rx="3" fill="#161B22" />
+        <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iVmlzaW9uIj4KICA8cGF0aCBmaWxsPSIjNDU5ZmVlIiBkPSJNMCAxaDd2MkgydjRIMHptMTcgMGg3djZoLTJWM2gtNXpNMCAxN2gydjRoNXYySDB6bTIyIDBoMnY2aC03di0yaDV6Ii8+CiAgPHBhdGggZmlsbD0iIzI3ODJiYiIgZD0iTTEgMTFoMlY5aDJWN2gzVjVoOHYyaDN2MmgydjJoMnYyaC0ydjJoLTJ2MmgtM3YySDh2LTJINXYtMkgzdi0ySDF6Ii8+CiAgPHBhdGggZmlsbD0iI2ZmZmFmMCIgZD0iTTQgMTFoMlY5aDNWN2g2djJoM3YyaDJ2MmgtMnYyaC0zdjJIOXYtMkg2di0ySDR6Ii8+CiAgPHBhdGggZmlsbD0iIzQ0ZTRkYiIgZD0iTTkgN2g2djJoMnY2aC0ydjJIOXYtMkg3VjloMnoiLz4KICA8cGF0aCBmaWxsPSIjMjMyMDQ4IiBkPSJNOSA5aDZ2Nkg5eiIvPgogIDxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik05IDloM3YzSDl6Ii8+Cjwvc3ZnPgo=" x="7" y="6" width="16" height="16" preserveAspectRatio="xMidYMid meet" />
+        <text x="29" y="18" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="11">Vision</text>
+      </svg>
+    
+      </g>
+    
+      <g transform="translate(90, 15)">
+        
+      <svg xmlns="http://www.w3.org/2000/svg" width="54" height="28" role="img" aria-label="RL">
+        <rect width="54" height="28" rx="3" fill="#161B22" />
+        <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iUkwiPgogIDxwYXRoIGZpbGw9IiNhYzc5ZWQiIGQ9Ik00IDE3aDd2LTVIOFY5aDNWNmgzdjNoLTJ2M2gydjhINHoiLz4KICA8cGF0aCBmaWxsPSIjOTI2NmQ4IiBkPSJNMCAxNGg4djhIMHoiLz4KICA8cGF0aCBmaWxsPSIjZjNlYWZmIiBkPSJNMiAxNmg0djRIMnoiLz4KICA8cGF0aCBmaWxsPSIjZmZhNDJhIiBkPSJNMTcgMGgzdjRoNHYzaC0ydjJoMXYzaC0zdi0yaC0zdjJoLTNWOWgxVjdoLTJWNGg0eiIvPgogIDxwYXRoIGZpbGw9IiNmZmVhNmQiIGQ9Ik0xNyAyaDJ2M2g0djFoLTJ2MmgtMVY3aC0zdjJoLTFWNmgtMlY1aDN6Ii8+Cjwvc3ZnPgo=" x="7" y="6" width="16" height="16" preserveAspectRatio="xMidYMid meet" />
+        <text x="29" y="18" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="11">RL</text>
+      </svg>
+    
+      </g>
+    
+      </g>
+    
+      <g transform="translate(25, 196)">
+              <text x="0%" y="0" text-anchor="start" class="subtitle">
                 Software
               </text>
             </g>
-      <g transform="translate(76, 132)">
+      <g transform="translate(76, 196)">
         
       <g transform="translate(0, 15)">
         <svg xmlns="http://www.w3.org/2000/svg" width="97.5" height="28" role="img" aria-label="PYTHON"><title>PYTHON</title><g shape-rendering="crispEdges"><rect width="97.5" height="28" fill="#161b22"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><image x="9" y="7" width="14" height="14" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMzc3NmFiIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+UHl0aG9uPC90aXRsZT48cGF0aCBkPSJNMTEuODU4IDBjLS45NzguMDA1LTEuOTEzLjA4OC0yLjczNi4yMzRDNi43LjY2MiA2LjI2IDEuNTU4IDYuMjYgMy4yMXYyLjE4Mmg1LjcyNXYuNzI3SDQuMTExYy0xLjY2NCAwLTMuMTIxIDEtMy41NzcgMi45MDMtLjUyNiAyLjE4MS0uNTQ5IDMuNTQyIDAgNS44Mi40MDcgMS42OTQgMS4zNzkgMi45MDIgMy4wNDMgMi45MDJoMS45Njl2LTIuNjE2YzAtMS44OSAxLjYzNS0zLjU1NyAzLjU3Ni0zLjU1N2g1LjcyYzEuNTkxIDAgMi44NjItMS4zMSAyLjg2Mi0yLjkxdi01LjQ1YzAtMS41NTMtMS4zMDktMi43MTgtMi44NjMtMi45NzdBMTggMTggMCAwIDAgMTEuODU4IDBNOC43NjIgMS43NTVjLjU5MSAwIDEuMDc0LjQ5MSAxLjA3NCAxLjA5NSAwIC42MDEtLjQ4MyAxLjA4Ny0xLjA3NCAxLjA4N0ExLjA4IDEuMDggMCAwIDEgNy42ODggMi44NWMwLS42MDQuNDgtMS4wOTUgMS4wNzQtMS4wOTVtOS42NTYgNC4zNjR2Mi41NDNjMCAxLjk3MS0xLjY3MSAzLjYzLTMuNTc3IDMuNjNIOS4xMjJjLTEuNTY2IDAtMi44NjIgMS4zNC0yLjg2MiAyLjkxdjUuNDUyYzAgMS41NTEgMS4zNDkgMi40NjQgMi44NjIgMi45MSAxLjgxMy41MzIgMy41NS42MjggNS43MiAwIDEuNDQtLjQxOCAyLjg2Mi0xLjI1OCAyLjg2Mi0yLjkxVjE4LjQ3aC01LjcxOXYtLjcyN2g4LjU4MmMxLjY2NCAwIDIuMjg0LTEuMTYgMi44NjItMi45MDMuNTk4LTEuNzkzLjU3My0zLjUxOCAwLTUuODE5LS40MS0xLjY1Ni0xLjE5Ni0yLjkwMy0yLjg2Mi0yLjkwM3ptLTMuMjE2IDEzLjgwN2ExLjA4IDEuMDggMCAwIDEgMS4wNzQgMS4wODhjMCAuNjA0LS40OCAxLjA5NC0xLjA3NCAxLjA5NC0uNTkyIDAtMS4wNzUtLjQ5LTEuMDc1LTEuMDk0IDAtLjYwMS40ODMtMS4wODggMS4wNzUtMS4wODgiLz48L3N2Zz4="/><text transform="scale(.1)" x="587.5" y="175" textLength="535" font-weight="bold">PYTHON</text></g></svg>
@@ -111,7 +140,7 @@
       </g>
     
       
-      <g transform="translate(112, 170)">
+      <g transform="translate(112, 234)">
         
       <g transform="translate(0, 15)">
         <svg xmlns="http://www.w3.org/2000/svg" width="70.75" height="28" role="img" aria-label="ROS"><title>ROS</title><g shape-rendering="crispEdges"><rect width="70.75" height="28" fill="#161b22"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><image x="9" y="7" width="14" height="14" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMjIzMTRlIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+Uk9TPC90aXRsZT48cGF0aCBkPSJNMi44MDcgMEMxLjM1MyAwIC4xNzMgMS4yMi4xNzMgMi43MjJjMCAxLjUwNCAxLjE4IDIuNzIzIDIuNjM0IDIuNzIzIDEuNDU1IDAgMi42MzUtMS4yMiAyLjYzNS0yLjcyM1M0LjI2MiAwIDIuODA3IDB6TTEyIDBjLTEuNDU1IDAtMi42MzQgMS4yMi0yLjYzNCAyLjcyMiAwIDEuNTA0IDEuMTggMi43MjMgMi42MzQgMi43MjMgMS40NTUgMCAyLjYzNC0xLjIyIDIuNjM0LTIuNzIzUzEzLjQ1NCAwIDEyIDB6bTkuMTkzIDBjLTEuNDU1IDAtMi42MzUgMS4yMi0yLjYzNSAyLjcyMiAwIDEuNTA0IDEuMTggMi43MjMgMi42MzUgMi43MjMgMS40NTUgMCAyLjYzNC0xLjIyIDIuNjM0LTIuNzIzUzIyLjY0NyAwIDIxLjE5MyAwek0yLjgwNyA5LjI3N0MxLjM1MyA5LjI3Ny4xNzMgMTAuNDk3LjE3MyAxMnMxLjE4IDIuNzIyIDIuNjM0IDIuNzIyYzEuNDU1IDAgMi42MzUtMS4yMTkgMi42MzUtMi43MjIgMC0xLjUwNC0xLjE4LTIuNzIzLTIuNjM1LTIuNzIzem05LjE5MyAwYy0xLjQ1NSAwLTIuNjM0IDEuMjItMi42MzQgMi43MjNzMS4xOCAyLjcyMiAyLjYzNCAyLjcyMmMxLjQ1NSAwIDIuNjM0LTEuMjE5IDIuNjM0LTIuNzIyIDAtMS41MDQtMS4xOC0yLjcyMy0yLjYzNC0yLjcyM3ptOS4xOTMgMGMtMS40NTUgMC0yLjYzNSAxLjIyLTIuNjM1IDIuNzIzczEuMTggMi43MjIgMi42MzUgMi43MjJjMS40NTUgMCAyLjYzNC0xLjIxOSAyLjYzNC0yLjcyMiAwLTEuNTA0LTEuMTgtMi43MjMtMi42MzQtMi43MjN6TTIuODA3IDE4LjU1NWMtMS40NTQgMC0yLjYzNCAxLjIyLTIuNjM0IDIuNzIyQy4xNzMgMjIuNzgxIDEuMzUzIDI0IDIuODA3IDI0YzEuNDU1IDAgMi42MzUtMS4yMiAyLjYzNS0yLjcyM3MtMS4xOC0yLjcyMi0yLjYzNS0yLjcyMnptOS4xOTMgMGMtMS40NTUgMC0yLjYzNCAxLjIyLTIuNjM0IDIuNzIyQzkuMzY2IDIyLjc4MSAxMC41NDYgMjQgMTIgMjRjMS40NTUgMCAyLjYzNC0xLjIyIDIuNjM0LTIuNzIzcy0xLjE4LTIuNzIyLTIuNjM0LTIuNzIyem05LjE5MyAwYy0xLjQ1NSAwLTIuNjM1IDEuMjItMi42MzUgMi43MjIgMCAxLjUwNCAxLjE4IDIuNzIzIDIuNjM1IDIuNzIzIDEuNDU1IDAgMi42MzQtMS4yMiAyLjYzNC0yLjcyM3MtMS4xOC0yLjcyMi0yLjYzNC0yLjcyMnoiLz48L3N2Zz4="/><text transform="scale(.1)" x="453.75" y="175" textLength="267.5" font-weight="bold">ROS</text></g></svg>
@@ -119,20 +148,20 @@
     
       <g transform="translate(80.75, 15)">
         
-      <svg xmlns="http://www.w3.org/2000/svg" width="80" height="28" role="img" aria-label="GAZEBO">
+      <svg xmlns="http://www.w3.org/2000/svg" width="80" height="28" role="img" aria-label="Gazebo">
         <rect width="80" height="28" rx="3" fill="#161B22" />
-        <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMCIgd2lkdGg9IjI4MC4wMDAwMDBwdCIgaGVpZ2h0PSIyODAuMDAwMDAwcHQiIHZpZXdCb3g9IjAgMCAyODAuMDAwMDAwIDI4MC4wMDAwMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaWRZTWlkIG1lZXQiPgoKPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4wMDAwMDAsMjgwLjAwMDAwMCkgc2NhbGUoMC4xMDAwMDAsLTAuMTAwMDAwKSIgZmlsbD0iI2YxNzkxNyIgc3Ryb2tlPSJub25lIj4KPHBhdGggZD0iTTEyMDUgMjU3MyBjLTIxOSAtMTM2IC0zMDYgLTE5MCAtNDYzIC0yODcgLTcwIC00MyAtMTUzIC05NSAtMTg0IC0xMTUgLTMxIC0yMCAtODcgLTU0IC0xMjQgLTc2IC0zNyAtMjIgLTc4IC01MCAtOTEgLTYyIGwtMjMgLTIyIDAgLTYxMSAwIC02MTEgMjMgLTIyIGMxMyAtMTIgMzYgLTI5IDUzIC0zOCAxNiAtOSA3NCAtNDUgMTI5IC03OSA1NSAtMzQgMTQ3IC05MiAyMDUgLTEyOCA1OCAtMzYgMTIxIC03NSAxNDAgLTg3IDQ5IC0zMiAzMTcgLTE5OCA0MjMgLTI2MiA0OCAtMjkgOTYgLTUzIDEwNiAtNTMgMTkgMCA0NiAxMiA5MSA0MiAxNCA5IDExMSA2OSAyMTUgMTMzIDEwNSA2NCAyMDYgMTI3IDIyNSAxNDAgNDMgMjcgMjkxIDE4MSA0NDQgMjc0IDMyIDIwIDY5IDQ2IDgyIDU4IGwyNCAyMiAwIDMxOSAwIDMxOSAtMjMgMjEgYy0yOSAyNyAtNjkgMjggLTEwNSAzIC0xNSAtMTAgLTg0IC01NCAtMTU0IC05NyAtNzEgLTQ0IC0xNTQgLTk2IC0xODUgLTExNiAtMzIgLTIwIC02NCAtMzcgLTcyIC0zNyAtNyAtMSAtMzMgMTMgLTU4IDI5IC0yNCAxNyAtNDYgMzAgLTQ4IDMwIC00IDAgLTU2IDMyIC0xODkgMTE3IGwtMzkgMjUgMjkgMTggYzUyIDMxIDI4MiAxNzQgMzY0IDIyNSA0NCAyOCAxMzkgODcgMjEyIDEzMiAyNTQgMTU3IDI2MyAxNjMgMjY2IDIwNSA0IDQxIC05IDUzIC0xMzMgMTI3IC0zOCAyMyAtMTEwIDY4IC0xNjAgOTkgLTQ5IDMyIC0xMjYgNzkgLTE3MCAxMDYgLTQ0IDI2IC0xMTcgNzEgLTE2MiA5OSAtNDYgMjkgLTE0OCA5MyAtMjI4IDE0MiAtODEgNTAgLTE1OCA5OCAtMTczIDEwNyAtMTUgOSAtMzggMTcgLTUyIDE3IC0xNSAwIC05NiAtNDQgLTE5NSAtMTA2eiBtMjg5IC0xMTAgYzUwIC0zMSAxMTQgLTcwIDE0MSAtODggNjEgLTM5IDEyNyAtODAgMjIwIC0xMzYgMzkgLTIzIDkzIC01NyAxMjAgLTc0IDI4IC0xOCAxMDMgLTY1IDE2OCAtMTA1IDk0IC01OSAxMTUgLTc1IDEwNiAtODYgLTYgLTggLTE2IC0xNCAtMjEgLTE0IC01IDAgLTE0IC01IC0yMSAtMTAgLTE0IC0xMiAtMjg5IC0xODQgLTQ4NyAtMzA1IC00MSAtMjUgLTEyOCAtNzkgLTE5MyAtMTIwIC02NCAtNDEgLTEyMiAtNzUgLTEyNyAtNzUgLTUgMCAtNjMgMzQgLTEyNyA3NSAtNjUgNDEgLTEzOCA4NiAtMTYzIDEwMSAtNzAgNDIgLTM3OSAyMzMgLTQzNSAyNjkgLTI3IDE4IC02OSA0MyAtOTIgNTYgLTI0IDEzIC00MyAyNiAtNDMgMjkgMCAzIDI4IDIzIDYzIDQ0IDM0IDIyIDg4IDU1IDExOSA3NSA2OSA0NCAxMzggODcgMjgzIDE3NiA2MSAzNyAxMjEgNzUgMTM1IDg0IDE0IDEwIDMyIDIwIDQwIDI0IDggNCA2MCAzNiAxMTUgNzEgNTUgMzYgMTAyIDY1IDEwNCA2NiAyIDAgNDQgLTI1IDk1IC01N3ogbS04NjIgLTcxNCBjOTAgLTU2IDE3NCAtMTA5IDE4OCAtMTE3IDE0IC05IDMzIC0yMSA0MyAtMjcgNjkgLTQwIDI4MyAtMTczIDMwMCAtMTg3IGwyMiAtMTggLTIyIC0xNyBjLTE3IC0xNSAtMjMxIC0xNDggLTMwMCAtMTg4IC0xMCAtNiAtMjkgLTE4IC00MyAtMjcgLTY5IC00NCAtMzUxIC0yMTggLTM1NSAtMjE4IC0zIDAgLTUgMjAzIC01IDQ1MCAwIDI0OCAyIDQ1MCA1IDQ1MCAyIDAgNzggLTQ1IDE2NyAtMTAxeiBtNzU2IC00NTYgYzE4IC0zIDQ1IDAgNjEgNiAyNiAxMSAzNSA4IDExNyAtNDMgNDkgLTMwIDExOSAtNzMgMTU3IC05NiAzNyAtMjIgNjcgLTQ1IDY3IC01MCAwIC04IC0zNSAtMzEgLTE5NSAtMTMwIC0xMyAtOCAtNzMgLTQ1IC0xMzMgLTgyIC02MCAtMzcgLTExNCAtNzQgLTEyMCAtODEgLTggLTkgLTEzIC05NiAtMTQgLTI1NSBsLTMgLTI0MSAtMTA1IDY2IGMtMTI3IDgwIC0xOTEgMTIwIC0zMzUgMjA4IC0xMzkgODYgLTIwMyAxMjYgLTI4OSAxODAgbC02OCA0MyAzOCAyNSBjMjIgMTMgNTkgMzYgODQgNTEgMjUgMTUgNzQgNDUgMTEwIDY4IDM2IDIyIDc3IDQ4IDkyIDU3IDMxIDE4IDI1NiAxNTkgMzgxIDIzOCA1NSAzNSA4OSA1MCAxMDIgNDYgMTEgLTMgMzUgLTcgNTMgLTEweiBtOTUyIC0yMjggbDAgLTIwNCAtNjcgLTQ0IGMtMzggLTI0IC05OSAtNjIgLTEzOCAtODYgLTM4IC0yMyAtOTcgLTU5IC0xMzAgLTgwIC01NCAtMzQgLTE4NSAtMTE1IC0zMzUgLTIwOCAtMzAgLTE5IC04MCAtNDkgLTExMCAtNjggLTMwIC0yMCAtNjMgLTQwIC03MiAtNDUgLTE3IC0xMCAtMTggMiAtMTggMTk3IGwwIDIwOCA0MiAyNSBjODkgNTMgMjg0IDE3MyAzNjMgMjI0IDExNyA3NSAxNjEgMTAzIDE3NSAxMDkgOCA0IDc1IDQ1IDE0OSA5MiA3NCA0NyAxMzYgODUgMTM4IDg1IDIgMCAzIC05MiAzIC0yMDV6IiBmaWxsPSIjZjE3OTE3Ii8+CjwvZz4KPC9zdmc+" x="7" y="6" width="16" height="16" preserveAspectRatio="xMidYMid meet" />
-        <text x="29" y="18" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="11">GAZEBO</text>
+        <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDQ4IDQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkdhemVibyI+CiAgPHBhdGggZmlsbD0iIzIzMWYyMCIgZD0iTTI0IDAgNDQgMTJ2M0wzMCAyNGw0IDIuNUw0NCAyMHYxNkwyNCA0OCA0IDM2VjEyeiIvPgogIDxwYXRoIGZpbGw9IiNmNTgxMTMiIGQ9Ik0yNCAzLjUgNDAgMTMgMjQgMjMgOCAxM3oiLz4KICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNNyAxNiAxOS41IDI0IDcgMzJ6bTEgMTkgMTQuNS05IDEuNSAxIDEuNi0xIDUuMyAzLTguNSA1LjFWNDR6bTE3LjUgMUw0MSAyNnY4TDI1LjUgNDR6Ii8+Cjwvc3ZnPgo=" x="7" y="6" width="16" height="16" preserveAspectRatio="xMidYMid meet" />
+        <text x="29" y="18" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="11">Gazebo</text>
       </svg>
     
       </g>
     
       <g transform="translate(170.75, 15)">
         
-      <svg xmlns="http://www.w3.org/2000/svg" width="101" height="28" role="img" aria-label="Issac Sim">
+      <svg xmlns="http://www.w3.org/2000/svg" width="101" height="28" role="img" aria-label="Isaac Sim">
         <rect width="101" height="28" rx="3" fill="#161B22" />
         <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTYwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE2MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KICA8dGl0bGUgaWQ9InRpdGxlIj5Jc2FhYyBTaW08L3RpdGxlPgogIDxnIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNNCAxMDlsNzYtMzUgNzYgMzV2MTJsLTc2IDM2LTc2LTM2WiIgZmlsbD0iIzI2M0IyRSIgc3Ryb2tlPSIjNzhCQzE5IiBzdHJva2Utd2lkdGg9IjQiLz4KICAgIDxwYXRoIGQ9Ik00IDEwOWw3Ni0zNSA3NiAzNS03NiAzNloiIGZpbGw9IiMzOTRGNDIiIHN0cm9rZT0iI0FCRUU0NCIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgICA8cGF0aCBkPSJNMjkgOThsNzYgMzVtLTUwLTQ3IDc2IDM1bTAtMjMtNzYgMzVtNTAtNDctNzYgMzVtNTEgMjR2MTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzgwQkMzNiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8cGF0aCBkPSJNOTkgMTAzbDE3LTggMTcgOHYxOWwtMTcgOC0xNy04WiIgZmlsbD0iIzc5QjgwMCIgc3Ryb2tlPSIjMTYyNTI3IiBzdHJva2Utd2lkdGg9IjMiLz4KICAgIDxwYXRoIGQ9Ik0xMDAgMTAzbDE2LTcgMTYgNy0xNiA4WiIgZmlsbD0iI0NFRkY2QiIvPgogICAgPHBhdGggZD0iTTExNiAxMTFsMTYtOHYxOGwtMTYgOFoiIGZpbGw9IiM1NTkzMDAiLz4KICAgIDxwYXRoIGQ9Ik0yMiAxMDhsNy0yMWgyOGw3IDIxcS0yMSAxMi00MiAwWiIgZmlsbD0iIzlDQUZDMiIgc3Ryb2tlPSIjMjkzNzQ0IiBzdHJva2Utd2lkdGg9IjQiLz4KICAgIDxwYXRoIGQ9Ik0zMiAxMDNsMy0xMmgxNmwzIDEyWiIgZmlsbD0iI0VGRjZGQyIvPgogICAgPHBhdGggZD0iTTI4IDcybDE1LTUwIDI0IDktMTAgNTJaIiBmaWxsPSIjQjdDOUQ5IiBzdHJva2U9IiMyOTM3NDQiIHN0cm9rZS13aWR0aD0iNCIvPgogICAgPHBhdGggZD0iTTM1IDY3bDEwLTMzIDEyIDUtOCAzMVoiIGZpbGw9IiNGN0ZBRkYiLz4KICAgIDxwYXRoIGQ9Ik0zNyA0OWwyMSA2IiBzdHJva2U9IiM1NjcwODkiIHN0cm9rZS13aWR0aD0iNSIvPgogICAgPHBhdGggZD0iTTUxIDM1TDYzIDEwbDU3IDI1LTggMjFaIiBmaWxsPSIjQjdDOUQ5IiBzdHJva2U9IiMyOTM3NDQiIHN0cm9rZS13aWR0aD0iNCIvPgogICAgPHBhdGggZD0iTTY2IDE2bDQxIDE4LTQgMTAtNDMtMThaIiBmaWxsPSIjRjdGQUZGIi8+CiAgICA8cGF0aCBkPSJNNzkgMjZsMTcgOCIgc3Ryb2tlPSIjNzZCOTAwIiBzdHJva2Utd2lkdGg9IjUiLz4KICAgIDxwYXRoIGQ9Ik0xMTYgNTF2MTVtLTEyIDE2LTQtMTIgNi02aDIwbDYgNi00IDEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyNjM0NDEiIHN0cm9rZS13aWR0aD0iMTIiLz4KICAgIDxwYXRoIGQ9Ik0xMDQgODJsLTQtMTIgNi02aDIwbDYgNi00IDEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNFNUVFRjUiIHN0cm9rZS13aWR0aD0iNyIvPgogICAgPHJlY3QgeD0iMTA2IiB5PSI1MSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjEzIiByeD0iMyIgZmlsbD0iIzZGODI5NiIvPgogICAgPGcgZmlsbD0iIzI1MzM0MiIgc3Ryb2tlPSIjQ0ZEQ0U4IiBzdHJva2Utd2lkdGg9IjQiPgogICAgICA8Y2lyY2xlIGN4PSI0MyIgY3k9Ijc5IiByPSIxOSIvPgogICAgICA8Y2lyY2xlIGN4PSI1NSIgY3k9IjIzIiByPSIyMCIvPgogICAgICA8Y2lyY2xlIGN4PSIxMTYiIGN5PSI0MyIgcj0iMTQiLz4KICAgIDwvZz4KICAgIDxnIGZpbGw9IiM5OERGMUYiPgogICAgICA8Y2lyY2xlIGN4PSI0MyIgY3k9Ijc5IiByPSIxMSIvPgogICAgICA8Y2lyY2xlIGN4PSI1NSIgY3k9IjIzIiByPSIxMiIvPgogICAgICA8Y2lyY2xlIGN4PSIxMTYiIGN5PSI0MyIgcj0iNyIvPgogICAgPC9nPgogICAgPHBhdGggZD0iTTQwIDc3bDMtM205LTUyIDQtNCIgc3Ryb2tlPSIjRTRGRkFEIiBzdHJva2Utd2lkdGg9IjQiLz4KICA8L2c+Cjwvc3ZnPg==" x="7" y="6" width="16" height="16" preserveAspectRatio="xMidYMid meet" />
-        <text x="29" y="18" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="11">Issac Sim</text>
+        <text x="29" y="18" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="11">Isaac Sim</text>
       </svg>
     
       </g>
