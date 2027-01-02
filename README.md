@@ -3,7 +3,7 @@ GL&HF
 <p align="center">
   <img
     src="./tech-stack.svg"
-    alt="Tech Stacks"
+    alt="Tech Stack: Robots, AI and Software"
   />
 </p>
 
