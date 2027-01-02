@@ -6,9 +6,9 @@
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
-        aria-label="Tech Stack: Hardware: AI: Software"
+        aria-label="Tech Stack: Robots: AI: Software"
       >
-        <title>Tech Stack: Hardware: AI: Software</title>
+        <title>Tech Stack: Robots: AI: Software</title>
 
         <rect
           x="0.5"
@@ -30,7 +30,7 @@
         
       <g transform="translate(25, 68)">
               <text x="0%" y="0" text-anchor="start" class="subtitle">
-                Hardware
+                Robots
               </text>
             </g>
       <g transform="translate(175.5, 68)">
